@@ -13,7 +13,8 @@
 
 ```bash
 git clone https://github.com/es3154/dsh-tavily-search.git
-dsh plugin --profile <profile> add D:/path/to/dsh-tavily-search
+cd dsh-tavily-search
+dsh plugin --profile <profile> add .
 ```
 
 `<profile>` 填你的 profile 名（例如 `tauri`、`web`、`desktop`）；`dsh plugin` 会转发给该 profile 里的 pnpm，因此**必须**带 `--profile`。
