@@ -12,7 +12,7 @@
  * key's state and recovery time, and declares `Config` so DSH's Settings page shows a
  * form for the same fields as the profile row.
  *
- * @module @local/dsh-tavily-search
+ * @module dsh-tavily-search
  */
 
 /** Cordis plugin name used by loader diagnostics. */
@@ -1051,7 +1051,7 @@ function optionLabel(value) {
 /**
  * Render the settings panel's page for this plugin as plain-text lines. The desktop
  * settings panel shows each plugin's contributed page; this module is that page for
- * `@local/dsh-tavily-search`, and the lines double as the data the model reads back.
+ * `dsh-tavily-search`, and the lines double as the data the model reads back.
  * @param provider - the live provider (its settings and key state are shown).
  * @param config - the mount's config instance, when rendering the plugin's own page.
  * @returns the panel lines.
