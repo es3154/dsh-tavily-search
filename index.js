@@ -12,7 +12,7 @@
  * key's state and recovery time, and declares `Config` so DSH's Settings page shows a
  * form for the same fields as the profile row.
  *
- * @module dsh-tavily-search
+ * @module @es3154/dsh-tavily-search
  */
 
 /** Cordis plugin name used by loader diagnostics. */

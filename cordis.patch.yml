@@ -18,7 +18,7 @@
 #    `TV_*` / `TAVILY_API_KEY` environment variables set in the launcher environment.
 - insert:
     - id: web-search-tavily
-      name: 'dsh-tavily-search'
+      name: '@es3154/dsh-tavily-search'
       config:
         apiKeyEnv:
           - TAVILY_API_KEY_1

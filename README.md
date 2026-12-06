@@ -37,7 +37,7 @@ dsh plugin --profile <profile> add .
   disabled: true
 - insert:
     - id: web-search-tavily
-      name: 'dsh-tavily-search'
+      name: '@es3154/dsh-tavily-search'
 ```
 
 卸载：先在补丁里恢复 `searchProvider` 与 `web-search-deepseek`，再执行

@@ -1,5 +1,5 @@
 /**
- * Browser half of dsh-tavily-search (factory format).
+ * Browser half of @es3154/dsh-tavily-search (factory format).
  *
  * A Key management page for the Settings panel. Keys are added one at a time (paste,
  * then 添加), each row shows its own live Tavily usage fetched straight from the browser
@@ -12,7 +12,7 @@
  * through `ctx.configForms.get(namespace)` and writes one field at a time with `set`.
  */
 window.__ModuleLoader__.load({
-  id: 'dsh-tavily-search',
+  id: '@es3154/dsh-tavily-search',
   factory(require) {
     const React = require('react')
     const h = React.createElement

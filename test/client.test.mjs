@@ -120,7 +120,7 @@ async function renderLoaded(page) {
 
 test('the page registers its Settings section with a browser usage lookup', () => {
   const { registration, exports } = loadFactory(eagerReact())
-  assert.equal(registration.id, 'dsh-tavily-search')
+  assert.equal(registration.id, '@es3154/dsh-tavily-search')
   const page = registerPage(exports, fakeForms([]).configForms)
   assert.equal(page.options.id, 'tavily-search')
   assert.equal(page.options.order, 25)
