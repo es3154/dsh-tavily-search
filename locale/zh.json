@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tavily 联网搜索",
+    "description": "Tavily 联网搜索，用来替换内置的 DeepSeek 联网搜索。需要自己的 Tavily API Key（在 tavily.com 注册即可免费获得）。在 Plugins → Tavily 联网搜索 → 设置 里填入多个 Key 并保存，然后重启 DSH 即可。每次搜索用剩余额度最多的 Key，某个 Key 用完、限流或被拒时立刻换下一个；用完的 Key 进入冷却并记录恢复时间，到点自动复查，也可以让助手调用 tavily_keys 查看每个 Key 的状态。没有配置 Key 时 web_search 不可用，错误信息会说明去哪里填。卸载或关闭前，请先把搜索服务商改回 DeepSeek。"
+  }
+}

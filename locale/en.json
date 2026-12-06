@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tavily web search",
+    "description": "Tavily search that replaces the built-in DeepSeek web search. Needs your own Tavily API key (register free at tavily.com). Open Plugins → Tavily web search → settings, list several keys in apiKeys, save, then restart DSH. Each search uses the key with the most remaining credits; when a key is used up, rate limited, or rejected the search switches to the next key immediately, and the used-up key rests with a recorded recovery time until it is re-checked automatically. The tavily_keys tool reports each key's state. Without a key, web_search is unavailable and its error names where to configure keys. Switch the search provider back to DeepSeek before disabling or removing this plugin."
+  }
+}

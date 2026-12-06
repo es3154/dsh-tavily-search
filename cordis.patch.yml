@@ -1,0 +1,37 @@
+# Tavily web search for DSH.
+#
+# 1. Point the web seam at this provider, so every web_search goes through Tavily.
+- id: web
+  name: '@deepseek-ai/dsh-web'
+  config:
+    searchProvider: tavily
+    fetchProvider: http
+#
+# 2. Turn off the built-in DeepSeek search provider so exactly one search
+#    provider stays registered. fetchProvider stays `http`; web_fetch is unaffected.
+- id: web-search-deepseek
+  name: '@deepseek-ai/dsh-web-search-deepseek'
+  disabled: true
+#
+# 3. The provider itself. Add API keys under `apiKeys` (or environment variable
+#    names under `apiKeyEnv`) after installation in cordis.patch.yml, or leave the
+#    `TV_*` / `TAVILY_API_KEY` environment variables set in the launcher environment.
+- insert:
+    - id: web-search-tavily
+      name: '@local/dsh-tavily-search'
+      config:
+        apiKeyEnv:
+          - TAVILY_API_KEY_1
+          - TAVILY_API_KEY_2
+          - TAVILY_API_KEY_3
+          - TAVILY_API_KEY_4
+          - TAVILY_API_KEY_5
+          - TAVILY_API_KEY_6
+          - TAVILY_API_KEY_7
+          - TAVILY_API_KEY_8
+          - TAVILY_API_KEY_9
+          - TAVILY_API_KEY_10
+          - TAVILY_API_KEY
+        searchDepth: basic
+        includeAnswer: basic
+        maxResults: 8
